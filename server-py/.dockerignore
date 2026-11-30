@@ -3,11 +3,12 @@
 .env.*
 
 # Local environments and caches
+# "**/" matches in every folder; a bare "__pycache__/" only matches at the top level
 venv/
 env/
-__pycache__/
-*.py[cod]
-.pytest_cache/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
 
 # Not needed at runtime
 .git/
