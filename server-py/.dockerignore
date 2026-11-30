@@ -1,0 +1,22 @@
+# Secrets: passed at runtime with --env-file, never baked into the image
+.env
+.env.*
+
+# Local environments and caches
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Not needed at runtime
+.git/
+tests/
+docker-compose.test.yml
+route.rest
+.rest
+setup
+package.json
+README*
+Dockerfile
+.dockerignore
